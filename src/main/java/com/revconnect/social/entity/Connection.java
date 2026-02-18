@@ -26,5 +26,8 @@ public class Connection {
 
     @ManyToOne
     private User user2;
+
+        //Just checking whether the collaboration working or not
+        
 }
 
